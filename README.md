@@ -21,6 +21,7 @@ The goal is to have enough details about each free tier so developers can choose
 - [**Code collaboration tools**](resources/code-collaboration-tools.md)
 - [**Content Delivery Networks**](resources/content-delivery-networks.md)
 - [**Emails**](resources/emails.md)
+    - [FairValid](resources/emails.md/#fairvalid)
     - [Postmark](resources/emails.md/#postmark)
     - [SendGrid](resources/emails.md/#sendgrid)
     - [SparkPost](resources/emails.md/#sparkpost)
