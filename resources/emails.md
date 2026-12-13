@@ -1,8 +1,18 @@
 # Emails
+- [FairValid](#fairvalid)
 - [Postmark](#postmark)
 - [SendGrid](#sendgrid)
 - [SparkPost](#sparkpost)
 - [Mailazy](#mailazy)
+
+## FairValid
+
+[Pricing and credit rules](https://fairvalid.com/pricing) · [API documentation](https://fairvalid.com/help/api)
+
+* *Free tier*: 300 shared credits monthly for eligible accounts, usable across email verification and FairMatch work-contact search.
+* *Pros*: Check supplied addresses or CSV lists through a web workspace, REST API or official MCP connection; preserve original CSV columns in the result.
+* *Limitations*: Requires an account. Valid or invalid verification costs 1 credit; unknown and catch-all results have zero net credit cost and remain uncertain. A newly delivered verified FairMatch work email costs 4 credits. This is verification/contact data, not an SMTP or mail-sending service.
+* *Exceeding the free tier*: Additional usage requires available paid credits; published top-ups are available. No unlimited free usage or automatic-invoice behaviour is implied.
 
 ## Postmark
 
